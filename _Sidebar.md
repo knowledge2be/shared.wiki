@@ -1,0 +1,1 @@
+![](https://your.knowledge2.be/shared/index.php/Welcome)
